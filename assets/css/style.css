@@ -1,0 +1,1993 @@
+@import url('https://fonts.googleapis.com/css2?family=Ingrid+Darling&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/*===========
+font-family: "Poppins", sans-serif;
+==========*/
+body{
+	margin: 0;
+	padding: 0;
+	font-family: "Poppins", sans-serif;
+}
+*{
+	list-style-type: none !important;
+	text-decoration: none !important;
+	outline: none !important;
+}
+h1,h2,h3,h4,h5{
+	font-family: "Abril Fatface", sans-serif;
+	margin: 0 !important;
+}
+h6{
+	font-family: "poppins", sans-serif;
+	margin: 0 !important;
+}
+p{
+	font-family: "Poppins", sans-serif;
+	margin: 0 !important;
+}
+ul{
+	padding: 0px !important;
+	margin: 0px !important;
+}
+.Bg-green{
+	background: #00543C;
+}
+.text-green{
+	color: #E9E9E9;
+	font-size: 35px;
+	line-height: 45px;
+	color: #00543C;
+}
+.button{
+	padding: 15px 40px;
+	background-color: #00543C;
+}
+button.navbar-toggler {
+    background: #fff;
+}
+li.nav-item{
+	text-align: center;
+}
+.header-section{
+/*	background: #fc0;*/
+}
+.navigation-area{}
+
+.navbar-nav a.nav-link.active{
+	color: #F9C431;
+}
+.navbar-nav a.nav-link{
+	color: #fff;
+	font-size: 16px;
+	font-weight: 500;
+	padding-left: 20px !important;
+}
+.navbar-nav a.nav-link:hover{
+	color: #F9C431;
+}
+
+.hero-section{
+	background: url(../../assets/images/1.png) no-repeat center center/cover;
+	min-height: 521;
+}
+.hero-area{
+	min-height: 521px;
+}
+.hero-box{
+	width: 100%;
+	margin: auto;
+	padding: 10px 0 !important;
+}
+.hero-intro{
+	width: 100%;
+	margin: auto !important;
+}
+.hero-intro h1{
+	font-size: 60px;
+	font-weight: 800;
+	line-height: 70px;
+	color: #fff;
+}
+.search{
+	width: 100%;
+	display: inline-block;
+}
+.search-box{
+	width: 90%;
+	float: left;
+	height: auto;
+	background: #fff;
+	padding: 15px 0;
+}
+.icon{
+	width: 20%;
+	float: left;
+	text-align: center;
+	padding: 6PX 0;
+}
+.icon i{
+	font-size: 22px;
+	color: #00543C;
+}
+.search-content{
+	width: 80%;
+	float: left;
+}
+.search-content h1{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 14px;
+line-height: 21px;
+color: #000000;
+}
+.search-content p{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 10px;
+line-height: 15px;
+color: #5F5C5C;
+
+
+}
+.search-icon{
+	float: left;
+	width: 10%;
+	height: auto;
+	background: #F9C431;
+	padding: 15px 0;
+	text-align: center;
+}
+.search-icon i{
+	font-size: 25px;
+	color: #fff;
+}
+.gallery-section{
+	background: #fff;
+	padding: 50px 0;
+}
+.gallery-intro{}
+.gallery-intro h1{
+	font-family: 'Abril Fatface',sans-serif;
+	font-style: normal;
+	font-weight: 700;
+	font-size: 35px;
+	line-height: 47px;
+	text-align: center;
+	color: #00543C;
+}
+.gallery-intro p{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 25px;
+	color: #000000;
+}
+.gallery-box1{
+	width: 100%;
+	display: inline-block;
+}
+.sec1{
+	width: 100%;
+	min-height: 273px;
+	background: url(../../assets/images/2.jpg) no-repeat center center/cover;
+	position:relative;
+}
+.gallery-content{
+	width: 100%;
+	padding: 10px;
+	background: #000;
+	opacity: 0.7;
+	padding-left: 10px;
+	position: absolute;
+	bottom: 0;
+}
+.gallery-content h2{
+	font-family: 'Poppins';
+	font-weight: 600;
+	font-size: 22px;
+	line-height: 26px;
+	color: #FFFFFF;
+}
+.sec2{
+	width: 49%;
+	background: url(../../assets/images/3.jpg) no-repeat center center/cover;
+	min-height: 277px;
+	float: left;
+	margin-right: 1%;
+	position: relative;
+}
+.sec3{
+	width: 49%;
+	background: url(../../assets/images/4.jpg) no-repeat center center/cover;
+	min-height: 277px;
+	float: left;
+	margin-left: 1%;
+	position: relative;
+}
+.gallery-image{
+	width: 100%;
+	display: inline-block;
+}
+.box{
+	width: 49%;
+	min-height: 277px;
+	float: left;
+	margin-left: 1%;
+}
+.sec4{
+	background: url(../../assets/images/5.jpg) no-repeat center center/cover;
+	min-height: 566px;
+	position: relative;
+}
+.sec5{
+	width: 100%;
+	background: url(../../assets/images/6.jpg) no-repeat center center/cover;
+	min-height: 275px;
+	float: left;
+	position: relative;
+}
+.sec6{
+	width: 100%;
+	background: url(../../assets/images/7.jpg) no-repeat center center/cover;
+	min-height: 275px;
+	float: left;
+	position: relative;
+}
+.why-start-us{
+	padding: 20px 0;
+	background: #fff;
+}
+.why-start-intro{}
+.why-start-intro h6{
+	font-family: 'Abril Fatface';
+	font-weight: 700;
+	font-size: 35px;
+	line-height: 47px;
+	text-align: center;
+	color: #00543C !important;
+}
+.why-start-content{
+	padding: 50px 0;
+}
+.start-box{
+	width: 100%;
+	float: left;
+}
+.start-box h1{
+	font-family: 'Poppins';
+	font-weight: 700;
+	font-size: 26px;
+	line-height: 40px !important;
+	text-align: center;
+	color: #FFFFFF;
+}
+.start-box p{
+	font-family: 'Poppins';
+	font-weight: 500;
+	font-size: 20px;
+	line-height: 30px;
+	text-align: center;
+	color: #FFFFFF;
+	margin: 20px 0 !important;
+}
+.start-box a{
+	font-size: 35px;
+	color: #F9C431;
+}
+.popular-destinations{
+	padding: 50px 0 !important;
+}
+.destinations-intro h1{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 30px;
+	line-height: 45px;
+	color: #000000;
+	margin: 20px 0 !important;
+}
+.destinations-box{}
+.destinations-box{
+	background: url(../../assets/images/8.jpg) no-repeat center center/cover;
+	min-height: 166px;
+}
+.destinations-box h1{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 28px;
+	line-height: 35px;
+	color: #FFFFFF;
+	position: absolute;
+	bottom: 7px;
+	left: 20px;
+}
+.our-offer{
+	padding: 50px 0;
+}
+.offer-intro{}
+.offer-intro h1{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 30px;
+	line-height: 45px;
+	color: #000000;
+	margin: 20px 0 !important;
+}
+.offer-box{
+	border: 1px solid #000;
+	width: 100%;
+	min-height: 475px !important;
+}
+.offer-img{
+	background: url(../../assets/images/12.jpg) no-repeat center center/cover;
+	min-height: 233px;
+}
+.offer-content{
+	width: 100%;
+	display: inline-block;
+}
+.offer-1{
+	width: 100%;
+	display: inline-block;
+	margin-bottom: 10px;
+
+}
+.offer-box1{
+	width: 70%;
+	float: left;
+	position: relative;
+}
+.offer-box1 h1{
+	font-family: 'Poppins';
+	font-weight: 700;
+	font-size: 18px;
+	line-height: 24px;
+	color: #000000;
+}
+.offer-box1 p{
+	font-family: 'Poppins';
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 20px;
+	color: #000000;
+}
+.offer-box1 ul{
+	position: absolute;
+	top: 20px;
+    left: 134px;
+}
+.offer-box1 ul li{
+	float: left;
+}
+.offer-box1 ul li a{
+	font-size: 14px;
+	color: #F9C431;
+}
+.offer-box2{
+	width: 30%;
+	float: left;
+	text-align: right;
+}
+.offer-box2 ul{
+	float: right;
+}
+.offer-box2 ul li{
+	float: left;
+	padding: 0 0 0 5px;
+}
+.offer-box2 ul li a{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 16px;
+	line-height: 24px;
+	color: #000000;
+}
+.offer-box2 ul li a i{
+	color: #000;
+	font-size: 22px;
+}
+.offer-2{
+	width: 100%;
+	display: inline-block;
+}
+.offer2-box1{
+	width: 60%;
+	float: left;
+	margin-top: 5px !important;
+}
+.offer2-box1 button{
+	outline: 0 !important;
+	border: 0 !important;
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 16px;
+	line-height: 16px;
+	color: #000000;
+	background-color: #F9C431;
+	border-radius: 0px;
+	padding: 5px 10px !important;
+	position: relative;
+	left: -8px;
+}
+.offer2-box1 ul{
+	margin-top: 10px !important;
+}
+.offer2-box1 ul li{
+/*	width: 100%; */
+padding: 12px 0 !important;
+}
+.offer2-box1 ul li a{
+	display: inline-block;
+	float: left;
+	width: 90%;
+	background: none !important;
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 14px !important;
+	line-height: 14px !important; 
+	color: #000000;
+	padding: 0 !important;
+}
+.offer2-box1 ul li i{
+	float: left;
+	width: 10%;
+	font-size: 16px;
+	color: #F9C431;
+}
+.offer2-box2{
+	width: 40%;
+	float: left;
+	text-align: center;
+    margin-top: -15px;
+}
+.offer2-box2 h1{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 50px;
+	line-height: 75px;
+	text-align: center;
+	color: #F9C431;
+}
+.offer2-box2 p{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 500;
+	font-size: 12px;
+	line-height: 18px;
+	text-align: center;
+	color: #000000;
+	margin-bottom: 20px !important;
+}
+.offer2-box2 a{
+	width: 100%;
+	display: inline-block;
+	padding: 7px 17px !important;
+	background: ;
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 500;
+	font-size: 14px;
+	line-height: 20px;
+	text-align: center;
+	color: #FFFFFF;
+	background: #00543C;
+}
+.offer-img a{
+	border: 0;
+	width: 100%;
+	display: inline-block;
+	padding: 7px 17px !important;
+	background: ;
+	font-family: 'Poppins';
+	font-style: normal;
+	font-size: 14px;
+	line-height: 20px;
+	text-align: center;
+	color: #FFFFFF !important;
+	background: #00543C;
+}
+.discover-offers{
+	margin: 10px 0 !important;
+	text-align: right !important;
+}
+.discover-offers a{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 500;
+	font-size: 20px;
+	line-height: 30px;
+	text-align: right;
+	text-decoration-line: underline !important;
+	color: #000000;
+}
+.Request-your-quote{
+	padding: 20px 0;
+	background: #fff;
+}
+.Request-your-quote{}
+.Request-your-quote-intro h1{
+	font-family: 'Abril Fatface';
+	font-weight: 700;
+	font-size: 35px;
+	line-height: 47px;
+	text-align: center;
+	color: #00543C !important;
+}
+.Request-your-quote-content{
+	padding: 30px 0;
+}
+.quote-content{
+	float: left;
+}
+.quote-content p{	
+	font-family: 'Poppins';
+	font-weight: 500;
+	font-size: 20px;
+	line-height: 30px;
+	text-align: center;
+	color: #FFFFFF;
+	margin: 20px 0 !important;
+}
+.quote-content a{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 18px;
+	line-height: 27px;
+	text-align: center;
+	color: #00543C;
+	background-color: #F9C431;
+	margin: 20px 0 0 0 !important;
+	display: inline-block;
+}
+.our-blog{
+	padding: 50px 0;
+}
+.blog-intro{}
+.blog-intro h1{
+	font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 45px;
+    color: #000000;
+}
+.blog-img{
+	width: 100%;
+	min-height: 345px;
+	background: url(../../assets/images/18.jpg) no-repeat center center/cover;
+	position:relative;
+}
+.blog-content{
+	width: 100%;
+	padding: 5px;
+	background: #000;
+	opacity: 0.7;
+	padding-left: 10px;
+	position: absolute;
+	bottom: 0;
+	display: inline-block;
+}
+.blog-content h2{
+	font-family: 'Poppins';
+	font-weight: 600;
+	font-size: 22px;
+	line-height: 26px;
+	color: #FFFFFF;
+}
+.para{
+	width: 90%;
+	float: left;
+}
+.para p{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px !important;
+	line-height: 20px;
+	color: #FFFFFF;
+	width: 100%;
+	display: inline-block;
+	margin: 5px 0 !important;
+}
+.arrow{
+	width: 10%;
+	float: left;
+	text-align: right;
+}
+.arrow a{
+	padding-top: 20px;
+	font-size: 14px;
+	display: inline-block;
+	color: #fff;
+}
+.blog-content p{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 20px;
+	color: #FFFFFF;
+	margin: 5px 0 !important;
+}
+.testimonials{
+	padding: 50px 0;
+	background: #fff;
+}
+.testimonials-intro{}
+.testimonials-intro h1{
+	font-family: 'Abril Fatface';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 36px;
+	line-height: 45px;
+	color: #00543C;
+}
+.testimonials-intro p{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 500;
+	font-size: 20px;
+	line-height: 30px;
+	color: #797171;
+}
+.testimonials-intro ul{
+	display: inline-block;
+}
+.testimonials-intro ul li{
+	float: left;
+}
+.testimonials-intro ul li a{
+	font-size: 20px;
+	color: #F9C431;
+}
+.testimonials-intro h6{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 500;
+	font-size: 16px;
+	line-height: 20px;
+	color: #797171;
+}
+.testimonials-box{
+	background: #E9E9E9;
+	min-height: 325PX;
+}
+.testimonials-box h1{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 500;
+	font-size: 26px;
+	line-height: 35px;
+	color: #454343;
+}
+.testimonials-box h2{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 300;
+	font-size: 14px;
+	line-height: 20px;
+	color: #7C7474;
+}
+.testimonials-box ul{
+	display: inline-block;
+}
+.testimonials-box ul li{
+	float: left;
+}
+.testimonials-box ul li a{
+	font-size: 20px;
+	color: #F9C431;
+}
+.testimonials-box h3{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 500;
+	font-size: 18px;
+	line-height: 24px;
+	color: #797171;
+	margin: 10px 0 !important;
+}
+.testimonials-box p{
+	margin: 10px 0!important;
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 300;
+	font-size: 16px;
+	line-height: 24px;
+	color: #797171;
+}
+.footer{
+	padding: 20px 0;
+}
+.footer-box{
+}
+.footer-intro{
+	
+}
+.footer-intro p{
+	font-style: normal;
+	font-weight: 400;
+	font-family: 'Poppins';
+	font-size: 14px;
+	line-height: 21px;
+	color: #FFFFFF;
+}
+.footer-intro p span{
+	font-weight: 700;
+}
+.my-para{
+	margin-top: 20px !important;
+}
+.footer-intro ul{
+	display: inline-block;
+	left: 0;
+}
+.footer-intro ul li{
+	float: left;
+	margin: 20px 5px 0 5px !important;
+}
+.footer-intro ul li a{
+	font-size: 30px;
+	color: #fff;
+
+}
+.footer-head h1{
+	padding-top: 25px !important;
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 18px;
+	line-height: 27px;
+	color: #FFFFFF;
+}
+.footer-intro h6{
+	margin-top: 30px !important;
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 21px;
+	color: #FFFFFF;
+}
+.footer-head{
+	min-height: 55px;
+	margin-bottom: 20px !important;
+}
+.my-ftr ul{
+	display: inline-block;
+}
+.my-ftr ul li{
+	width: 100%;
+	float: left;
+	margin: 0px !important;
+}
+.my-ftr ul li a{
+	font-style: normal;
+	font-weight: 400;
+	font-family: 'Poppins';
+	font-size: 14px;
+	line-height: 14px;
+	color: #FFFFFF;
+}
+.copyright-intro{}
+.copyright-intro p{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 500;
+	font-size: 14px;
+	line-height: 21px;
+	color: #FFFFFF;
+}
+.footer-bar{
+	padding: 10px 0 !important;
+	background: #00845E;
+}
+.footer-bar-intro{}
+.footer-bar-intro ul li{
+	float: left;
+	margin: 0 10px;
+}
+.footer-bar-intro ul li a{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 500;
+	font-size: 14px;
+	line-height: 21px;
+	color: #FFFFFF;
+}
+.offer-box1 ul.list{
+	left: 105px !important;
+}
+/*=====chisiamo css=======*/
+.chisamo{
+	padding: 50px 0;
+	background: #fff;
+}
+.chisamo-intro{ 
+text-align:center; 
+}
+.chisamo-intro h1{
+	font-family: 'Abril Fatface';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 35px;
+	line-height: 47px;
+	color: #00543C;
+	margin: 20px 0 !important;
+}
+.chisamo-intro p{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 27px;
+	color: #020101;
+}
+/*=====ideeviaggio css=======*/
+.ideeviaggio{
+	padding: 50px 0;
+	background: #fff;
+}
+.ideeviaggio-intro{}
+.ideeviaggio-intro h1{
+	font-family: 'Abril Fatface';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 35px;
+	line-height: 47px;
+	text-align: center;
+	color: #00543C;
+	margin: 20px 0 !important;
+}
+.ideeviaggio-intro p{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 27px;
+	text-align: center;
+	color: #020101;
+}
+.offer-box1 ul.myt{
+	left: 173px !important;
+}
+.offer-box1 ul.myp{
+	left: 160px !important;
+}
+.offer-box1 ul.myq{
+	left: 95px !important;
+}
+.offer-box1 ul.myr{
+	left: 129px !important;
+}
+.offer-box1 ul.mys{
+	left: 125px !important;
+}
+.offer-box1 ul.myu{
+	left: 107px !important;
+}
+.trendy-intro{
+	width: 80%;
+	float: left;
+}
+.trendy-intro h1{
+font-family: 'Abril Fatface';
+font-style: normal;
+font-weight: 700;
+font-size: 40px;
+line-height: 45px;
+color: #000000;
+margin-bottom: 10px !important;
+}
+.trendy-intro p{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 25px;
+color: #000000;
+margin: 10px 0 !important;
+}
+.trendy-price{
+	width: 20%;
+	float: left;
+	text-align: center;
+	margin-top: 30px !important;
+}
+.trendy-price p{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 18px;
+text-align: center;
+color: #000000;
+}
+.trendy-price h1{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 700;
+font-size: 50px;
+line-height: 60px;
+text-align: center;
+color: #F9C431;
+}
+.trendy-price a{
+	padding: 9px 35px !important;
+    background: ;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+    color: #FFFFFF;
+    background: #00543C;
+}
+.mrgn-btm{
+	margin-bottom: 20px !important ;
+}
+.travel-ideas{
+	padding: 50px 0;
+}
+.travel-box{
+	min-height: 500px;
+	border: 1px solid #000;
+}
+.travel-img{
+	min-height: 217px;
+}
+.travel-content{
+	width: 100%;
+}
+.travel-intro1{
+	width: 100%;
+	display: inline-block;
+	padding: 10px 0 !important;
+}
+.box1{
+	width: 70%;
+	float: left;
+}
+.box1 h6{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 25px;
+color: #000000;
+margin-bottom: 10px !important;
+}
+.box1 h6::before{
+	content: "\f5b0";
+	font-family: "FontAwesome";
+	font-size: 20px;
+	color: #000;
+	padding-right: 20px;
+}
+.box1 h1{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 700;
+font-size: 25px;
+line-height: 30px;
+color: #000000;
+margin-bottom: 5px !important;
+}
+.box2{
+	width: 30%;
+	float: left;
+}
+.box2 h6{
+margin-top: 20px !important;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 25px;
+text-align: center;
+color: #000000;
+}
+.box2 h6::after{
+	content: "\f073";
+	font-size: 20px;
+	font-family: "FontAwesome";
+	color: #000;
+	padding-left: 5px !important;
+}
+.box2 P{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 20px;
+text-align: center;
+color: #000000;
+}
+.box1 p{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 18px;
+	line-height: 28px;
+	color: #000000;
+	margin-bottom: 10px !important;
+}
+.box1 button{
+	padding: 2px 20px !important;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 25px;
+    text-align: center;
+    color: #000;
+    background: #F9C431;
+    border: 0 !important;
+    position: relative;
+    left: -8px;
+}
+.box2 h2{
+	font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 60px;
+    text-align: center;
+    color: #F9C431;
+}
+.box2 h3{
+	font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    text-align: center;
+    color: #000000;
+    margin-bottom: 20px !important;
+}
+.box2 a{
+	padding: 9px 35px !important;
+    background: ;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+    color: #FFFFFF;
+    background: #00543C;
+}
+.box1 ul{
+	width: 100%;
+}
+.box1 ul li{
+	float: left;
+	width: 50%;
+}
+.box1 ul li i{
+	font-size: 16px;
+    color: #F9C431;
+}
+.box1 ul li a{
+	font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px !important;
+    line-height: 14px !important;
+    color: #000000;
+}
+.text-warning{
+	font-size: 20px !important;
+}
+/*=============
+vedi Viaggio Barcellona Css
+===============*/
+
+.vedi-gallery{
+	padding: 50px 0;
+}
+.vedi-gallery-box{
+	width: 100%;
+}
+.vedi-intro{
+	min-height: 100px;
+}
+.vedi-intro h1{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 700;
+font-size: 22px;
+line-height: 30px;
+color: #000000;
+}
+.vedi-intro h2{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 24px;
+color: #00543C;
+}
+.vedi-intro p{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 24px;
+color: #00543C;
+}
+.vedi-img{
+	background: url(../../assets/images/53.jpg) no-repeat center center/cover;
+	min-height: 350px;
+}
+.vedi-intro p span{
+font-size: 16px !important;
+}
+.vedi-right{
+	text-align: right !important;
+}
+.why-visit-barcelona{
+	padding: 50px 0;
+}
+.barcelona-intro{}
+.barcelona-intro h1{
+	font-family: 'Abril Fatface';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 30px;
+	line-height: 40px;
+	color: #00543C;
+	margin-bottom: 10px !important;
+}
+.barcelona-intro p{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 30px;
+	color: #000000;
+	text-align: justify;
+	width: 95%;
+	margin-bottom: 10px !important;
+}
+.barcelona-faq{}
+.faq-box{
+	border: 1px solid #000;
+}
+.faq-box h1{
+font-family: 'Abril Fatface';
+font-style: normal;
+font-weight: 700;
+font-size: 25px;
+line-height: 34px;
+color: #00543C;
+margin-bottom: 10px !important;
+}
+.faq-box ul {
+      list-style: none;
+      padding: 0;
+}
+.faq-box ul li {
+     display: flex;
+     align-items: flex-start;
+     margin-bottom: 15px;
+}
+.faq-box ul li i {
+	font-size: 20px;
+	color: #F9C431;
+	padding-right: 10PX;
+}
+.faq-box ul li span {
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 20px;
+	color: #000000;
+}
+.small-text {
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 300;
+	font-size: 11px !important;
+	line-height: 0px !important;
+	color: #000000;
+}
+.journey{
+	padding: 50px 0;
+}
+.journey-intro{}
+.journey-intro h1{
+	font-family: 'Abril Fatface';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 25px;
+	line-height: 34px;
+	color: #00543C;
+	margin-bottom: 10px !important;
+}
+.journey-intro h2{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 14px;
+	line-height: 25px;
+	color: #00543C;
+}
+.journey-intro p{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 24px;
+	color: #000000;
+	text-align: justify;
+	width: 95%;
+	margin-bottom: 50px !important;
+}
+.form-control {
+    display: block;
+    width: 100%;
+    padding: 0.375rem 0.75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--bs-body-color);
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background: rgba(0, 84, 60, 0.3) !important;
+    opacity: 0.3px;
+    background-clip: padding-box;
+    border: var(--bs-border-width) solid var(--bs-border-color);
+    border-radius: 0 !important ;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+.form-container {
+	background-color: #E9E9E9;
+	padding: 20px;
+/*	max-width: 600px;*/
+	border-radius: 0 !important;
+}
+.form-container h2 {
+	font-family: 'Abril Fatface';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 30px;
+	line-height: 40px;
+	color: #00543C;
+	margin-bottom: 20px;
+}
+.btn-custom {
+    background-color: #1e5128;
+    color: white;
+}
+.btn-custom:hover {
+    background-color: #164020;
+}
+.mb-3 label{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 21px;
+color: #000000;
+}
+button#decrement {
+    border-radius: 0;
+}
+button#increment {
+    border-radius: 0;
+}
+.privacy{
+font-family: 'Poppins' !important;
+font-style: normal !important;
+font-weight: 700 !important;
+font-size: 11px !important;
+line-height: 15px !important;
+color: #000000;
+}
+.privacy span{
+	text-decoration: underline !important;
+}
+.mb-3 p{
+font-family: 'Poppins' !important;
+font-style: normal !important;
+font-weight: 400 !important;
+font-size: 10px !important;
+line-height: 15px !important;
+color: #000000 !important;
+}
+.form-check-input[type=checkbox]{
+	border-radius: 0 !important;
+}
+button.invia-button{
+	width: 100%;
+    display: inline-block;
+    padding: 7px 17px !important;
+    background: ;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+    color: #FFFFFF;
+    background: #00543C;
+    border: 0 !important;
+}
+/*=====================
+  Viaggi di gruppo CSS
+=======================*/
+.di-box{
+	width: 60%;
+}
+.ci-box{
+	width: 40%;
+}
+.ci-box h6{
+	margin: 10px 0 0 0 !important;
+}
+.di-box h6{
+	margin: 0 !important;
+}
+.di-box h1{
+	margin: 0 !important;
+}
+.di-box p{
+	margin: 0 !important;
+}
+.gruppo{
+	padding: 5px 0 !important;
+}
+.mrg-top{
+	position: relative;
+	top: -20px;
+}
+.dia-box{
+	min-height: 450px !important;
+}
+/*==================
+	Last Minute
+====================*/
+.di-box h5{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 25px;
+color: #000000;
+}
+.travel-more-area{
+	text-align: right;
+}
+.travel-more-area a{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 30px;
+text-align: right;
+text-decoration-line: underline !important;
+color: #000000;
+}
+/*====================
+	BLOG Page CSS
+======================*/
+.blog-page-content{
+	padding: 50px 0;
+	background: #fff;
+}
+.blog-page-intro{}
+.blog-page-intro h1{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 700;
+font-size: 30px;
+line-height: 45px;
+color: #000000;
+margin-bottom: 10px !important;
+}
+.blog-page-intro p{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 25px;
+color: #000000;
+}
+.blog-box{
+	width: 100%;
+	position: relative;
+}
+.blog-img{
+	width: 100%;
+}
+
+/*====================
+BLOG Le spiagge più belle Page CSS
+======================*/
+.note {
+	width: 95%;
+	float: left;
+	display: flex;
+	justify-content: space-between;
+}
+.note a{
+	padding-top: 5px;
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 20px;
+	color: #FFFFFF;
+}
+.note a span{
+	padding-top: 5px;
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 20px;
+	text-decoration: underline !important;
+	color: #FFFFFF;
+}
+.new-content h2{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 26px;
+line-height: 39px;
+color: #FFFFFF;
+}
+/*====================
+BLOG Le spiagge più belle 2 Page CSS
+======================*/
+.new-blog{
+	padding: 25px 0;
+}
+.new-blog-intro{}
+.new-blog-intro h1{
+font-family: 'Abril Fatface';
+font-style: normal;
+font-weight: 700;
+font-size: 40px;
+line-height: 54px;
+text-align: center;
+color: #00543C;
+margin-bottom: 20px !important;
+}
+.new-blog-intro p{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 28px;
+text-align: center;
+color: #000000;
+}
+.paragraph{
+	padding: 50px 0 25px 0;
+	background: #fff;
+}
+.paragraph p{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 25px;
+	color: #000000;
+}
+.blog-detail{
+	padding: 25px 0;
+	background: #fff;
+}
+.blog-detail-intro{}
+.blog-detail-intro h1{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 20px;
+	line-height: 30px;
+	color: #000000;
+}
+.blog-detail-intro p{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 25px;
+	color: #000000;
+}
+.blog-picture{
+	background: url(../../assets/images/86.jpg) no-repeat center center/cover;
+	min-height: 350px;
+}
+a.my-a{
+	text-decoration: underline !important;
+	color: #000 !important;
+}
+.blog-more{
+	padding: 10px 0;
+	background: #fff;
+}
+.blog-more-content{
+	text-align: right;
+}
+.blog-more-content a{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 30px;
+text-align: right;
+color: #000000;
+}
+/*=================
+	Contact Page Css
+===================*/
+.contact-area{
+	padding: 50px 0;
+}
+.content-box{
+	padding: 10px 0;
+}
+.content-box i{
+	font-size: 34px;
+	color: #F9C431;
+}
+.content-box h1{
+	font-family: "Poppins", sans-serif;
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 24px;
+	margin: 15px 0 !important;
+}
+.content-box p{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-size: 14px;
+	line-height: 20px;
+	color: #000000;
+}
+.chisamo-2{
+	text-align: left !important;
+}
+.chisamo-2 p{
+	margin-bottom: 20px !important;
+	font-size: 14px;
+	line-height: 24px;
+}
+.chisamo-2 a{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 24px;
+text-align: center;
+color: #000000;
+background: #F9C431;
+padding: 5px 15px;
+}
+/*=====================
+Richiedi il tuo preventivo
+=======================*/
+.request-your-quote{
+	padding: 50px 0;
+	background: #fff;
+}
+.quote-intro{}
+.quote-intro h1{
+	font-family: 'Abril Fatface';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 30px;
+	line-height: 40px;
+	color: #00543C;
+	margin: 10px 0 !important;
+}
+.quote-intro p{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 30px;
+color: #000000;
+margin: 10x 0;
+}
+.contact-from-2-area{
+	padding: 50px 0;
+}
+.form{
+	border: 1px solid #000;
+}
+button.btn.btn-outline-secondary {
+    border-radius: 0;
+}
+.form-check{
+            padding-top: 40px;
+        }
+        .travel-form-section {
+            background-color: #ffffff;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .travel-form-section label {
+            font-weight: bold;
+        }
+        .travel-form-section input,
+        .travel-form-section textarea {
+            background-color: #d8e6dc;
+            border: 1px solid #ccc;
+            border-radius: 0;
+        }
+        .travel-form-check-input {
+            border-radius: 0;
+        }
+        .btn-travel-submit {
+            background-color: #3eb24f;
+            color: white;
+            border-radius: 0;
+        }
+        .btn-travel-submit:hover {
+            background-color: #32993e;
+        }
+p.privacy-policy{
+	font-family: 'Poppins' !important;
+	font-weight: 700 !important;
+	font-size: 12px !important;
+	line-height: 15px !important;
+	color: #000000 !important;
+}	
+p.privacy-policy span{
+	font-family: 'Poppins' !important;
+	font-weight: 400 !important;
+	font-size: 12px !important;
+	line-height: 15px !important;
+	color: #000000 !important;
+}	
+.travel-form-section h5{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 20px;
+	line-height: 30px;
+	color: #00543C;
+	margin-bottom: 30px !important;
+}
+.mb-3 label {
+	margin-bottom: 20px;
+}
+.my-bx{
+	padding-top: 60px !important;
+}
+.travel-info{
+	width: 60% !important;
+}
+.policy-text{
+	width: 90%;
+	float: left;
+}
+.policy-button{
+	width: 10%;
+	float: left;
+	text-align: center;
+}
+.policy-button a{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 14px;
+line-height: 35px;
+text-align: center;
+color: #FFFFFF;
+background: #00543C;
+width: 100%;
+display: inline-block;
+}
+/*=====================
+Lavora con noi Page CSS!
+=======================*/
+.work-with-us-area{
+	padding: 50px 0;
+}
+.work-with-us-intro{
+	text-align: center;
+}
+.work-with-us-intro p{
+	font-family: 'Poppins';
+	font-weight: 400;
+	font-size: 18px;
+	line-height: 25px;
+	color: #000000;
+}
+.work-row-1{
+	border-top: 1px solid #000;
+}
+.work-row-1 h1{
+	font-family: 'Abril Fatface';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 20px;
+	line-height: 30px;
+	color: #000000;
+}
+.work-row-1 p{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 25px;
+	color: #000000;
+}
+.work-row-1 ul{
+	display: inline-block;
+}
+.work-row-1 ul li{
+	float: left;
+	width: 100%;
+}
+.work-row-1 ul li i{
+	font-size: 10px;
+}
+.work-row-1 ul li a{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 25px;
+	color: #000000;
+}
+.work-box{
+	width: 100%;
+	display: flex;
+	justify-content: end;
+	align-items: end;
+	min-height: 350px;
+}
+.box-intro{
+	width: 40%;
+	background: #e9e9e9;
+}
+.box-intro p{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+color: #000000;
+}
+.ideal-experience-area{
+	padding: 50px 0;
+}
+.experience-box{
+	min-height: 500px;
+	border: 1px solid #000;
+}
+.experience-img{
+	background: url(../../assets/images/108.jpg) no-repeat center center/cover !important;
+	min-height: 217px;	
+}
+.experinence-head{
+	display: flex;
+	justify-content: space-between;
+	align-items: start;
+}
+.experinence-head h1, h2 ,h3{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 16px;
+	line-height: 25px;
+	color: #000000;
+}
+.experinence-head h1 i{
+	font-size: 20px;
+	padding-right: 5px;
+}
+.experinence-head h2{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 16px;
+	line-height: 25px;
+	color: #000000;
+}
+.experinence-head h2 i{
+	font-size: 20px;
+	padding-right: 5px;
+}
+.experinence-head h3{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 16px;
+	line-height: 25px;
+	color: #000000;
+	text-align: center;
+}
+.experinence-head h3 i{
+	font-size: 20px;
+	padding-left: 5px;
+}
+.experinence-head h3{
+	margin-right: 18px !important;
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 600;
+	font-size: 16px;
+	line-height: 25px;
+	color: #000000;
+	text-align: center;
+}
+.experinence-head h3 span{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 25px;
+text-align: center;
+color: #000000;
+}
+.experience-price{
+	width: 100%;
+	display: inline-block;
+}
+.exp-conetent{
+	width: 70%;
+	float: left;
+}
+.exp-conetent h1{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 700;
+	font-size: 22px;
+	line-height: 25px;
+	color: #000000;
+}
+.exp-conetent p{
+	font-family: 'Poppins';
+	font-style: normal;
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 20px;
+	color: #000000;
+	width: 90%;
+}
+.exp-price{
+	width: 30%;
+	float: left;
+}
+.exp-price h1{
+margin-top: 20px !important;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 700;
+font-size: 46px;
+line-height: 25px;
+text-align: center;
+color: #F9C431;
+}
+.exp-price p{
+margin-top: 10px !important;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 25px;
+text-align: center;
+color: #000;
+}
+.experince-list {
+	width: 100%;
+	display: inline-block;
+}
+.exp-list{
+	width: 65%;
+	float: left;
+}
+.exp-list button{
+	padding: 2px 20px !important;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 25px;
+    text-align: center;
+    color: #000;
+    background: #F9C431;
+    border: 0 !important;
+    position: relative;
+    left: -8px;
+}
+.exp-list ul{
+	margin-top: 10px !important;
+	width: 100%;
+	display: inline-block;
+
+}
+.exp-list ul li{
+	width: 50%;
+	float: left;
+}
+.exp-list ul li i{
+	font-size: 16px;
+    color: #F9C431;
+}
+.exp-list ul li{
+	font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px !important;
+    line-height: 14px !important;
+    color: #000000;
+}
+.exp-button{
+	width: 35%;
+	float: left;
+	margin-top: 40px !important;
+	text-align: center;
+}
+.exp-button a{
+	display: inline-block;
+	width: 100%;
+	padding: 9px 35px !important;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+    color: #FFFFFF;
+    background: #00543C;
+}
+.experience-description{
+	text-align: right;
+}
+.experience-description a{
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 20px;
+line-height: 30px;
+text-align: right;
+text-decoration-line: underline !important;
+color: #000000;
+}
+.test-star{
+	font-size: 32px !important;
+}
+.terme-intro h1{
+font-family: 'Abril Fatface';
+font-style: normal;
+font-weight: 700;
+font-size: 35px;
+line-height: 47px;
+text-align: center;
+color: #00543C;
+margin: 10px 0 !important;
+}
+.terme-intro p{
+margin: 10px 0 !important;
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 25px;
+text-align: center;
+color: #000000;
+}
+.cosa-button a{
+	position: relative;
+	left: 0;
+}
